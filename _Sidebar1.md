@@ -1,4 +1,4 @@
-Another sidebar:
+Quick Jumps:
 
 ## Group1:
 - [Another page](https://github.com/harshraj22/Practice_plan/wiki/Another-page)
